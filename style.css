@@ -1,0 +1,17 @@
+#login {
+    margin-top: 50px;
+}
+
+#main {
+    display: none;
+}
+
+#loginMessage {
+    display: none;
+}
+
+@media (min-width: 992px) {
+    #canvasContainer {
+        margin-top: -1.5rem;
+    }
+}
